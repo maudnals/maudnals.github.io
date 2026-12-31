@@ -2,7 +2,7 @@
 
 I'm a **Developer Relations Engineer** at Google working on Chrome.
 
-I focus on building **trustworthy web and AI systems**, bridging **web security, privacy, AI evals, and developer experience**.
+I focus on **trustworthy web and AI systems**. I work across security, privacy, evals, and developer experience.
 
 <p align="center">
   <img width="350" height="255" alt="A screenshot of multicolor triangles implemented through 3d programming in C++" src="https://github.com/maudnals/maudnals.github.io/blob/main/images/triangles.jpg?raw=true"><br/>
